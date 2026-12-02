@@ -1,0 +1,85 @@
+{
+ "title": "守株待兔",
+ "subtitle": "不勞而獲的夢，終究會落空",
+ "credit": "關西國小 資訊組｜Vincent Wang 製作・AI 協助",
+ "shots": [
+  {
+   "img": "shot1.png",
+   "label": "農夫在田裡耕作",
+   "motion": "zoom_in",
+   "lines": [
+    "從前，宋國有一個農夫，",
+    "每天在田裡辛苦耕種。"
+   ],
+   "video": "shot1.mp4",
+   "min_dur": 7.0
+  },
+  {
+   "img": "shot2.png",
+   "label": "兔子撞上樹樁",
+   "motion": "pan_left_shake",
+   "lines": [
+    "有一天，一隻兔子慌慌張張跑過田邊，",
+    "砰的一聲，撞上了樹樁！"
+   ],
+   "video": "shot2.mp4",
+   "min_dur": 7.0
+  },
+  {
+   "img": "shot3.png",
+   "label": "農夫高舉兔子大笑",
+   "motion": "zoom_in",
+   "lines": [
+    "農夫不費吹灰之力撿到兔子，",
+    "開心得不得了。"
+   ],
+   "video": "shot3.mp4",
+   "min_dur": 7.0
+  },
+  {
+   "img": "shot4.png",
+   "label": "農夫坐在樹樁旁等待",
+   "motion": "pan_right",
+   "lines": [
+    "他心想：要是每天都有兔子撞上來就好了！",
+    "從此放下鋤頭，天天守在樹樁旁。"
+   ],
+   "video": "shot4.mp4",
+   "min_dur": 7.0
+  },
+  {
+   "img": "shot5.png",
+   "label": "田地長滿雜草",
+   "motion": "zoom_out",
+   "lines": [
+    "日子一天天過去，兔子再也沒出現，",
+    "田裡卻長滿了雜草。"
+   ],
+   "video": "shot5.mp4",
+   "min_dur": 7.0
+  },
+  {
+   "img": "shot6.png",
+   "label": "村民指著農夫大笑",
+   "motion": "zoom_in",
+   "lines": [
+    "最後，他成了全宋國的笑柄。"
+   ],
+   "video": "shot6.mp4",
+   "min_dur": 7.0
+  }
+ ],
+ "ending": {
+  "lines": [
+   "守株待兔，比喻死守狹隘的經驗、不知變通，",
+   "或是妄想不勞而獲。",
+   "想要收穫，還是要靠自己努力喔！"
+  ],
+  "card_title": "守株待兔",
+  "card_text": [
+   "比喻死守狹隘經驗、不知變通，",
+   "或妄想不勞而獲。"
+  ],
+  "source": "出自《韓非子・五蠹》"
+ }
+}
